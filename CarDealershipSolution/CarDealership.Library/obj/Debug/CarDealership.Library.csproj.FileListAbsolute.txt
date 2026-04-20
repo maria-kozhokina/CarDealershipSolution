@@ -1,0 +1,6 @@
+C:\Users\marik\Dropbox\ПК\Desktop\2-ое образование\Технология программирования\3 семестр\CarDealershipSolution\CarDealership.Library\bin\Debug\CarDealership.Library.dll
+C:\Users\marik\Dropbox\ПК\Desktop\2-ое образование\Технология программирования\3 семестр\CarDealershipSolution\CarDealership.Library\bin\Debug\CarDealership.Library.pdb
+C:\Users\marik\Dropbox\ПК\Desktop\2-ое образование\Технология программирования\3 семестр\CarDealershipSolution\CarDealership.Library\obj\Debug\CarDealership.Library.csproj.AssemblyReference.cache
+C:\Users\marik\Dropbox\ПК\Desktop\2-ое образование\Технология программирования\3 семестр\CarDealershipSolution\CarDealership.Library\obj\Debug\CarDealership.Library.csproj.CoreCompileInputs.cache
+C:\Users\marik\Dropbox\ПК\Desktop\2-ое образование\Технология программирования\3 семестр\CarDealershipSolution\CarDealership.Library\obj\Debug\CarDealership.Library.dll
+C:\Users\marik\Dropbox\ПК\Desktop\2-ое образование\Технология программирования\3 семестр\CarDealershipSolution\CarDealership.Library\obj\Debug\CarDealership.Library.pdb

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13846724-8B8F-4ECD-AA2D-DD8EE2664A17}|CarDealership.Tests\\CarDealership.Tests.csproj|c:\\users\\marik\\dropbox\\\u043F\u043A\\desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\cardealershipsolution\\cardealership.tests\\carpricecalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13846724-8B8F-4ECD-AA2D-DD8EE2664A17}|CarDealership.Tests\\CarDealership.Tests.csproj|solutionrelative:cardealership.tests\\carpricecalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7EBEDFD-EF05-4BE9-A54F-6E38EA98A62F}|CarDealership.Console\\CarDealership.Console.csproj|c:\\users\\marik\\dropbox\\\u043F\u043A\\desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\cardealershipsolution\\cardealership.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7EBEDFD-EF05-4BE9-A54F-6E38EA98A62F}|CarDealership.Console\\CarDealership.Console.csproj|solutionrelative:cardealership.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77DEB7EC-2912-43E9-8C10-2301BA88A421}|CarDealership.Library\\CarDealership.Library.csproj|c:\\users\\marik\\dropbox\\\u043F\u043A\\desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\cardealershipsolution\\cardealership.library\\carpricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77DEB7EC-2912-43E9-8C10-2301BA88A421}|CarDealership.Library\\CarDealership.Library.csproj|solutionrelative:cardealership.library\\carpricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13846724-8B8F-4ECD-AA2D-DD8EE2664A17}|CarDealership.Tests\\CarDealership.Tests.csproj|c:\\users\\marik\\dropbox\\\u043F\u043A\\desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\cardealershipsolution\\cardealership.tests\\cardealership.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{13846724-8B8F-4ECD-AA2D-DD8EE2664A17}|CarDealership.Tests\\CarDealership.Tests.csproj|solutionrelative:cardealership.tests\\cardealership.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarDealership.Tests",
+              "DocumentMoniker": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\CarDealership.Tests\\CarDealership.Tests.csproj",
+              "RelativeDocumentMoniker": "CarDealership.Tests\\CarDealership.Tests.csproj",
+              "ToolTip": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\CarDealership.Tests\\CarDealership.Tests.csproj",
+              "RelativeToolTip": "CarDealership.Tests\\CarDealership.Tests.csproj",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswBsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-20T08:20:30.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\CarDealership.Console\\Program.cs",
+              "RelativeDocumentMoniker": "CarDealership.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\CarDealership.Console\\Program.cs",
+              "RelativeToolTip": "CarDealership.Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:17:09.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarPriceCalculatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\CarDealership.Tests\\CarPriceCalculatorTests.cs",
+              "RelativeDocumentMoniker": "CarDealership.Tests\\CarPriceCalculatorTests.cs",
+              "ToolTip": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\CarDealership.Tests\\CarPriceCalculatorTests.cs",
+              "RelativeToolTip": "CarDealership.Tests\\CarPriceCalculatorTests.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAD0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:16:33.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarPriceCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\CarDealership.Library\\CarPriceCalculator.cs",
+              "RelativeDocumentMoniker": "CarDealership.Library\\CarPriceCalculator.cs",
+              "ToolTip": "C:\\Users\\marik\\Dropbox\\\u041F\u041A\\Desktop\\2-\u043E\u0435 \u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u044F \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\CarDealershipSolution\\CarDealership.Library\\CarPriceCalculator.cs",
+              "RelativeToolTip": "CarDealership.Library\\CarPriceCalculator.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowB8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T06:41:53.828Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
